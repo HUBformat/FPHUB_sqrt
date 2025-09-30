@@ -1,5 +1,5 @@
 // Wrapper para el módulo de división en formato HUB, adaptado a la interfaz de FPnew.
-module fpnew_hub_divider_wrapper #(
+module fpnew_hub_sqrt_wrapper #(
   parameter fpnew_pkg::fp_format_e FpFormat = fpnew_pkg::FP16,
   parameter int unsigned WIDTH = fpnew_pkg::fp_width(FpFormat),
   parameter int unsigned M = fpnew_pkg::man_bits(FpFormat),
