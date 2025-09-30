@@ -101,8 +101,10 @@ module FPHUB_sqrt #(
     logic negative, inf, zero;
     assign is_special_case = negative | inf | zero;
 
-    
-   
+    /* Variable: res_mantissa
+        Mantissa of the result.
+    */
+    logic [M-1:0] res_mantissa;
 
     always_ff @(posedge clk or negedge rst_l) begin
 
@@ -294,11 +296,6 @@ module FPHUB_sqrt #(
         Number of leading zeros in the normalized mantissa.
     */
     int leading_zeros;
-
-    /* Variable: res_mantissa
-        Mantissa of the result.
-    */
-    logic [M-1:0] res_mantissa;
 
     /* Variable: f1_fly
         Complement of F1 for on-the-fly conversion.
