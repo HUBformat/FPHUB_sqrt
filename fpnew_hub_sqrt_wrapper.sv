@@ -38,7 +38,7 @@ module fpnew_hub_sqrt_wrapper #(
     .res(hub_res_output),      
     .finish(hub_finish_signal),       
     .computing(hub_computing_signal),
-    .special_case_detected(hub_special_case_detected_signal)
+    .is_special_case(hub_special_case_detected_signal)
   );
 
   // Mapeo de los operandos del FPnew al formato de HUB
