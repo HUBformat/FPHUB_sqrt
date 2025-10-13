@@ -55,6 +55,7 @@ module fpnew_hub_sqrt_wrapper #(
 
   // in_ready_o está activo cuando la FPU está lista para recibir una nueva operación de división
   assign in_ready_o = ~hub_computing_signal;
+
   // out_valid_o se activa cuando la entrada es válida y el op_i es de división
   assign out_valid_o = hub_finish_signal;
 
