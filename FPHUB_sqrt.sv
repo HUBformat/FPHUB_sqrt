@@ -333,6 +333,8 @@ module FPHUB_sqrt #(
                 
             end
 
+        end else begin
+            res_mantissa = '0;
         end
     end
 
