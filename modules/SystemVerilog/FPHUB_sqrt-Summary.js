@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("SystemVerilogModule:FPHUB_sqrt","FPHUB_sqrt");NDSummary.OnSummaryLoaded("SystemVerilogModule:FPHUB_sqrt",[["SystemVerilog","SystemVerilog"]],[["Modules","Module"]],[[2,0,0,"FPHUB_sqrt"]]);

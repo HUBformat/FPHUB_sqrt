@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ini",["Section"],[["Initial",,[[,"Initial step of the algorithm",,,0,"File:FPHUB_sqrt.sv:Initial_step_of_the_algorithm"]]],["Initialization",,[[,,,,0,"File:FPHUB_sqrt.sv:Initialization"]]]]);

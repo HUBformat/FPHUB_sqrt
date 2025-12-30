@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("lea",["Variable"],[["leading_zeros",,[[,,,,0,"File:FPHUB_sqrt.sv:leading_zeros"]]]]);

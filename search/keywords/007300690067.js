@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sig",["Section"],[["Signals",,[[,"Intermediate Signals declaration",,,0,"File:FPHUB_sqrt.sv:Intermediate_Signals_declaration"]]]]);

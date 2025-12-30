@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("rec",["Section"],[["Recurrence",,[[,"Recurrence step of the algorithm",,,0,"File:FPHUB_sqrt.sv:Recurrence_step_of_the_algorithm"]]]]);

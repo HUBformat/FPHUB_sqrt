@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("res",["Variable"],[["res_exponent",,[[,,,,0,"File:FPHUB_sqrt.sv:res_exponent"]]],["res_mantissa",,[[,,,,0,"File:FPHUB_sqrt.sv:res_mantissa"]]]]);
